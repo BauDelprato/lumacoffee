@@ -1,0 +1,18 @@
+:root{
+
+    --primary:#6F4E37;
+    --secondary:#D9B382;
+    --background:#F8F5F2;
+    --surface:#FFFFFF;
+
+    --text:#2D2D2D;
+    --text-light:#666;
+
+    --radius:14px;
+
+    --transition:.3s ease;
+
+    --shadow:
+        0 8px 30px rgba(0,0,0,.08);
+
+}

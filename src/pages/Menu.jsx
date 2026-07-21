@@ -1,10 +1,14 @@
-import Navbar from "../components/Navbar";
+import Navbar from "../components/sections/Navbar";
+import Hero from "../components/sections/Hero";
+import Categories from "../components/sections/Categories";
 
 function Menu() {
     return (
         <>
-            <h1>Mi Menú Virtual</h1>
-            <Navbar />
+            <h1>Luma Coffee - Menú Virtual</h1>
+            <Hero/>
+            <Categories />
+            <Navbar/>
         </>
     );
 }
