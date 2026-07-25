@@ -1,0 +1,93 @@
+.products{
+
+    padding:6rem 8%;
+
+    background:var(--background);
+
+}
+
+.products-header{
+
+    text-align:center;
+
+    margin-bottom:3rem;
+
+}
+
+.products-title{
+
+    margin-top:.5rem;
+
+    font-size:2.5rem;
+
+}
+
+.products-subtitle{
+
+    color:var(--primary);
+
+    font-weight:600;
+
+    text-transform:uppercase;
+
+    letter-spacing:2px;
+
+}
+
+.products-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+
+    gap:1.5rem;
+
+}
+
+.product-card{
+
+    background:var(--surface);
+
+    border-radius:var(--radius);
+
+    padding:2rem;
+
+    box-shadow:var(--shadow);
+
+    transition:var(--transition);
+
+    cursor:pointer;
+
+}
+
+.product-name{
+
+    font-size:1.1rem;
+
+    font-weight:600;
+
+}
+
+.product-card:hover{
+
+    transform:translateY(-8px);  /* animation de hover para que la tarjeta se eleve */
+
+}
+
+.product-icon{
+
+    font-size:3rem;
+
+    margin-bottom:1rem;
+
+}
+
+.product-price{
+
+    font-size:1.2rem;
+
+    font-weight:600;
+
+    color:var(--primary);
+
+}

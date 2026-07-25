@@ -2,7 +2,7 @@ import "./Categories.css";
 
 import categories from "../../data/categories";
 
-function Categories(){
+function Categories({ selectedCategory, onCategorySelect }){
 
     return(
 
@@ -18,7 +18,7 @@ function Categories(){
 
                 <h2 className="categories-title">
 
-                    Explora nuestras categorías
+                    Explora nuestros productos
 
                 </h2>
 
@@ -29,7 +29,12 @@ function Categories(){
                 {categories.map((category)=>(
                     <div
                         key={category.id}
-                        className="category-card"
+                        className={
+                            selectedCategory === category.id
+                            ? "category-card active"
+                            : "category-card"
+                        }
+                        onClick={() => onCategorySelect(category.id)}
                     >
 
                         <div className="category-icon">
