@@ -3,14 +3,22 @@ import "./ProductGrid.css";
 import products from "../../data/products";
 import categories from "../../data/categories";
 
-function ProductGrid( { selectedCategory } ) {
+function ProductGrid( { categoryId } ) {
+
+    /*debug*//*
+    console.log(categoryId);
+    console.log(categoryIdNumber);
+    console.log(products);
+    console.log(filteredProducts);*/
+
+    const categoryIdNumber = Number(categoryId);
 
     const filteredProducts = products.filter(
-        (product) => product.categoryId === selectedCategory
+        (product) => product.categoryId === categoryIdNumber
     );
 
     const selectedCategoryData = categories.find(
-        (category) => category.id === selectedCategory
+        (category) => category.id === categoryIdNumber
     );
 
     return (

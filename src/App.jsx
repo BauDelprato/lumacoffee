@@ -1,12 +1,17 @@
-/* import { useState } from 'react'
-import reactLogo from './assets/react.svg' */
+
+import { Routes, Route } from "react-router-dom";
 
 import './App.css'
 import Menu from './pages/Menu'
+import CategoryPage from "./pages/CategoryPage";
 
 function App() {
-
-  return <Menu />
+  return (
+    <Routes>
+      <Route path="/" element={<Menu/>}/>
+      <Route path="/category/:categoryId" element={<CategoryPage/>}/>
+    </Routes>
+  )
 }
 
 export default App

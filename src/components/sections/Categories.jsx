@@ -1,8 +1,10 @@
 import "./Categories.css";
-
+import { useNavigate } from "react-router-dom";
 import categories from "../../data/categories";
 
-function Categories({ selectedCategory, onCategorySelect }){
+function Categories(){
+
+    const navigate = useNavigate();
 
     return(
 
@@ -27,30 +29,24 @@ function Categories({ selectedCategory, onCategorySelect }){
             <div className="categories-grid">
 
                 {categories.map((category)=>(
-                    <div
-                        key={category.id}
-                        className={
-                            selectedCategory === category.id
-                            ? "category-card active"
-                            : "category-card"
-                        }
-                        onClick={() => onCategorySelect(category.id)}
-                    >
 
-                        <div className="category-icon">
+                <div
+                    key={category.id}
+                    className="category-card"
+                    onClick={() => navigate(`/category/${category.id}`)}
+                >
 
-                            {category.icon}
-
-                        </div>
-
-                        <h3 className="category-name">
-
-                            {category.name}
-
-                        </h3>
-
+                    <div className="category-icon">
+                        {category.icon}
                     </div>
-                ))}
+
+                    <h3 className="category-name">
+                        {category.name}
+                    </h3>
+
+                </div>
+
+            ))}
 
             </div>
 

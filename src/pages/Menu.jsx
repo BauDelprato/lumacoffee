@@ -1,16 +1,8 @@
-import { useState } from "react";
 
 import Navbar from "../components/sections/Navbar";
 import Hero from "../components/sections/Hero";
 import Categories from "../components/sections/Categories";
-import ProductGrid from "../components/products/ProductGrid";
 function Menu() {
-
-    const [selectedCategory, setSelectedCategory] = useState(0);
-
-    function handleCategorySelect(categoryId){
-        setSelectedCategory(categoryId);
-    }
 
     return (
         <>
@@ -18,19 +10,8 @@ function Menu() {
 
             <Hero/>
 
-            <Categories
-                
-                selectedCategory={selectedCategory}
-                onCategorySelect={handleCategorySelect}
+            <Categories/>
             
-            />
-
-            <ProductGrid 
-
-                selectedCategory={selectedCategory}
-
-            />
-
             <Navbar/>
 
             
