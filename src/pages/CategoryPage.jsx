@@ -1,7 +1,7 @@
 
 import { useParams } from "react-router-dom";
 import ProductGrid from "../components/products/ProductGrid";
-
+import Footer from "../components/sections/Footer";
 function CategoryPage() {
 
     const { categoryId } = useParams();
@@ -11,6 +11,8 @@ function CategoryPage() {
     return (
             <>
                 <ProductGrid categoryId={categoryId} />
+
+                <Footer/>
             </>
     )
             

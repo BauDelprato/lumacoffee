@@ -1,0 +1,68 @@
+.hero{
+
+    min-height:80vh;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    text-align:left;
+
+    padding:0 8%;
+
+    background:var(--primary);
+
+}
+
+
+
+.hero-content {
+
+    display:flex;
+    flex-direction:column;
+    gap:2rem;
+    max-width: 550px;
+    font-size:1.1rem;
+    line-height:1.8;
+}
+
+
+
+.hero-content h1{
+
+    font-size:4.5rem;
+    font-weight:800;
+    line-height:1;
+
+    
+
+    color:white;
+    font-family:var(--font-hero);
+
+}
+
+.hero-content h2{
+
+    font-size:2rem;
+    font-weight:600;
+
+    color:var(--secondary);
+
+}
+
+.hero-content p{
+
+    font-size:1.15rem;
+    line-height:1.8;
+
+    color:var(--secondary);
+    font-family:var(--font-hero);
+}
+
+.hero-image img{
+
+    max-width: 450px;
+    width: 100%;
+
+}
+

@@ -1,10 +1,17 @@
+import "./Hero.css"
+
+import heroImage from "../../assets/hero-img.png";
+
 function Hero () {
     return (
         <div className="hero">
             <div className="hero-content">
-                <h2>Bienvenido a Luma Coffee</h2>
+                <h1>Luma Coffee</h1>
+                <h2>Bienvenido</h2>
                 <p>Disfruta de nuestra selección de cafés y productos de alta calidad.</p>
-                <button>Explorar Menú</button>
+            </div>
+            <div className="hero-image">
+                <img src={heroImage} alt="Imagen de café" />
             </div>
         </div>
     );
