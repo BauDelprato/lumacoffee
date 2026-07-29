@@ -1,10 +1,15 @@
 import "./Hero.css"
+import Particles from "../particles/Particles.jsx";
 
 import heroImage from "../../assets/hero-img.png";
 
 function Hero () {
+
+    
+
     return (
         <div className="hero">
+            <Particles />
             <div className="hero-content">
                 <h1>Luma Coffee</h1>
                 <h2>Bienvenido</h2>
