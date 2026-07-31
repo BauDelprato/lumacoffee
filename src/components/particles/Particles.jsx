@@ -54,7 +54,7 @@ function Particles(){
                     Math.PI * 2
                 );
 
-                ctx.fillStyle = "#503b27";
+                ctx.fillStyle = "#D9B382";
                 ctx.fill();
 
             });
