@@ -37,7 +37,7 @@ function Categories(){
                 >
 
                     <div className="category-icon">
-                        {category.icon}
+                        <img src={category.icon} alt={category.name} />
                     </div>
 
                     <h3 className="category-name">

@@ -91,12 +91,14 @@
 
 .hero-image img{
 
-    max-width: 450px;
+    max-width: 400px;
     width: 130%;
 
     position:relative;
     z-index:1;
 
+    filter: sepia(1) saturate(2) hue-rotate(340deg) brightness(1.2);
+    
 }
 
 @keyframes heroAppear {

@@ -5,12 +5,6 @@ import categories from "../../data/categories";
 
 function ProductGrid( { categoryId } ) {
 
-    /*debug*//*
-    console.log(categoryId);
-    console.log(categoryIdNumber);
-    console.log(products);
-    console.log(filteredProducts);*/
-
     const categoryIdNumber = Number(categoryId);
 
     const filteredProducts = products.filter(
@@ -20,6 +14,12 @@ function ProductGrid( { categoryId } ) {
     const selectedCategoryData = categories.find(
         (category) => category.id === categoryIdNumber
     );
+
+
+    console.log(categoryId);
+    console.log(categoryIdNumber);
+    console.log(products);
+    console.log(filteredProducts);
 
     return (
         <section className="products">
@@ -46,6 +46,9 @@ function ProductGrid( { categoryId } ) {
             </div>
         </section>
     );
+
+
+    
 
 }
 

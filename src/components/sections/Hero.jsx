@@ -1,7 +1,7 @@
 import "./Hero.css"
 import Particles from "../particles/Particles.jsx";
 
-import heroImage from "../../assets/hero-img.png";
+import heroImage from "../../assets/hero/hero-img.png";
 
 function Hero () {
 

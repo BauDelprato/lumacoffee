@@ -1,6 +1,6 @@
 .categories{
 
-    padding:6rem 8%;
+    padding:5rem 8%;
 
     background:var(--background);
 
@@ -60,6 +60,7 @@
 
     cursor:pointer;
 
+
 }
 
 .category-name{
@@ -74,12 +75,20 @@
 
     transform:translateY(-8px);  /* animation de hover para que la tarjeta se eleve */
 
+
 }
 
 .category-icon{
 
-    font-size:3rem;
-
     margin-bottom:1rem;
 
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.category-icon img{
+    width:56px;
+    height:56px;
+    object-fit:contain;
 }
