@@ -4,7 +4,7 @@
     overflow:hidden;
 
     min-height:80vh;
-
+    
     display:flex;
     justify-content:space-between;
     align-items:center;
@@ -13,7 +13,7 @@
 
     padding:0 8%;
 
-    background:var(--background-hero);
+    background:var(--background-alt);
 
 }
 
