@@ -1,16 +1,66 @@
-# React + Vite
+# ☕ Luma Coffee
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Luma Coffee is a fictional café website built with **React** and **Vite**. It simulates a modern digital menu where customers can browse product categories and explore the available drinks and desserts through a clean, responsive interface.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Responsive design for desktop, tablet, and mobile.
+- Interactive product categories.
+- Dynamic product pages using React Router.
+- Modern and minimal UI.
+- Smooth scrolling experience.
+- Fully component-based architecture.
 
-## React Compiler
+## Technologies
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- JavaScript (ES6+)
+- CSS3
+- React Router
 
-## Expanding the ESLint configuration
+## Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Clone the repository:
+
+```bash
+git clone https://github.com/yourusername/LumaCoffee.git
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## Project Structure
+
+```
+src/
+├── assets/
+├── components/
+├── data/
+├── pages/
+├── App.jsx
+└── main.jsx
+```
+
+## Purpose
+
+This project was created as a personal learning project to practice modern frontend development with React, responsive design, and component-based architecture.
+
+## Author
+
+**Juan Bautista Delprato**
+
+## License
+
+This project is for educational and portfolio purposes only.
+
+© 2026 Bautista Delprato. All rights reserved.
